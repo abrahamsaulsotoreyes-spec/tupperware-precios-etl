@@ -1,0 +1,163 @@
+pdf_pagina,clave,codigo_sap,nombre,color,capacidad,medidas,incluye,precio_regular,precio_oferta,legible
+2,D-702C,,Tazón Classic 1.4 L,,Cap. 1.4 L,,,224.90,109.90,si
+2,D-703B,,Tazón Classic 1.9 L,,Cap. 1.9 L,,,234.90,114.90,si
+2,D-701B,,Tazón Classic 1 L,,Cap. 1 L,,,209.90,99.90,si
+3,G-217BA,,Aqua Fresh 2 L,Verde,Cap. 2 L c/u,,,269.90,129.90,si
+3,G-217AH,,Aqua Fresh 2 L,Morado,Cap. 2 L c/u,,,269.90,129.90,si
+4,D-809,,Dúo Tazón Modular 950,,Cap. 950 ml c/u,,,,259.90,si
+4,D-47AL,,Tazón de Lujo,Azul,Cap. 630 ml c/u,,,204.90,89.90,si
+4,D-47AP,,Tazón de Lujo,Morado,Cap. 630 ml c/u,,,204.90,89.90,si
+4,D-724B,,Tazón Modular 950,,Cap. 950 ml,,,239.90,139.90,si
+5,D-911A,,Refri Inteligente Vertical 3.2 L,,Cap. 3.2 L,,,339.90,229.90,si
+5,D-516C,,Refri Inteligente Mediano,,Cap. 4.4 L,,,399.90,279.90,si
+6,C-102J,,Frigofechador Mediano #2,,Cap 1.5 L,,,269.90,159.90,si
+6,C-101S,,Frigofechador Mediano #1,,Cap. 550 ml,,,229.90,134.90,si
+7,F-248AF,,Platos de Cena Floresta (4),,,Miden: 27.5 cm c/u aprox.,,369.90,289.90,si
+7,F-251BM,,Platos Hondos Floresta (4),,Cap. 700 ml c/u,,,299.90,199.90,si
+7,G-153W,,Vasos Chicos Floresta (4),,Cap. 275 ml c/u,,,299.90,139.90,si
+8,G-133BS,,Jarra Murano Jumbo,,Cap. 3.7 L,,,434.90,289.90,si
+8,G-912,,Vasos Murano Grandes,,Cap. 500 ml c/u,,No incluye Sellos.,279.90,199.90,si
+8,F-1037,,Platos para Postre Floresta (2),,,Miden: 20.5 cm c/u aprox.,,162.45,99.90,si
+9,J-126F,,Jarrita y Vasitos Decoret,,,,Incluye: Jarrita Cap. 280 ml y Vasitos (4) Cap. 60 ml c/u,259.90,179.90,si
+10,SWT010,,Súper Dicer Tupperware®,,Cap. de Uso 870 ml,,*Incluye Sello,1309.90,799.90,si
+11,SW1799V,,Tabla Flexible Living Tupperware®,Verde,,Miden: 40 cm X 30 cm c/u aprox.,,234.90,109.90,si
+11,SW1799F,,Tabla Flexible Living Tupperware®,Rosa,,Miden: 40 cm X 30 cm c/u aprox.,,234.90,109.90,si
+11,SW1799B,,Tabla Flexible Living Tupperware®,Morada,,Miden: 40 cm X 30 cm c/u aprox.,,234.90,109.90,si
+11,SW1799A,,Tabla Flexible Living Tupperware®,Azul,,Miden: 40 cm X 30 cm c/u aprox.,,234.90,109.90,si
+12,G-187BJ,,Practivaso,Rojo,Cap. 470 ml c/u,,,189.90,79.90,si
+12,G-187BA,,Practivaso,Azul,Cap. 470 ml c/u,,,189.90,79.90,si
+12,H-139AF,,Cuadrilunch Click,,,Mide: 14.7 X 13.6 X 5.3 cm aprox.,,199.90,79.90,si
+13,H-40N,,Recipiente Portavianda 1X,,Cap. 850 ml,,Incluye: Recipiente Portavianda (1),189.90,159.90,si
+13,H-153A,,Recipiente Portavianda 2X,,Cap. 850 ml c/u,,Incluye: Recipiente Portavianda (2),,279.90,si
+13,H-125M,,Recipiente Portavianda 3X,,Cap. 850 ml c/u,,Incluye: Recipiente Portavianda (3),,339.90,si
+14,G-323CK,,Eco Twist® 750 ml,Khaki,Cap. 750 ml c/u,,,189.90,99.90,si
+14,G-323CL,,Eco Twist® 750 ml,Naranja,Cap. 750 ml c/u,,,189.90,99.90,si
+15,W-1408,,Tupper Cepillo Pro,,,Mide: 37.4 X 5 cm aprox.,,289.90,179.90,si
+15,G-280GA,,Eco Twist® 1 L,Morado Glitter,Cap. 1 L c/u,,,214.90,124.90,si
+15,G-280GB,,Eco Twist® 1 L,Aqua Glitter,Cap. 1 L c/u,,,214.90,124.90,si
+16,G-406T,,Eco Vaso,,Cap. 490 ml,,,279.90,159.90,si
+16,SW2046W,,Termo Tup Abre Fácil Tupperware®,Gris,Cap. 430 ml c/u,,,629.90,399.90,si
+16,SW2046Z,,Termo Tup Abre Fácil Tupperware®,Negro,Cap. 430 ml c/u,,,629.90,399.90,si
+17,SW8042Z,,Termo Tup 500 con Correa Tupperware®,,Cap. 500 ml,,,634.90,439.90,si
+17,SW9153,,Termo Taza Tupperware®,,Cap. 400 ml,,,594.90,429.90,si
+18,F-667R,,Tazoncito Ilúmina Michi Black,,Cap. 200 ml,,,189.90,164.90,si
+18,G-392J,,Súper Vaso Ilúmina Michi Black,,Cap. 800 ml,,,249.90,199.90,si
+18,Y-682B,,Llévatelos en paquete,,200 ml + 800 ml,,Incluye: Tazoncito Ilúmina y Súper Vaso Ilúmina Michi Black,,229.90,si
+19,G-1055,,AquaVibe 1.2 L Para Toda la Vida,,Cap. 1.2 L,,*No Incluye Popote,259.90,179.90,si
+20,A-428CE,,Bote Toque Mágico D Para Toda la Vida,,Cap. 4.3 L,,,324.90,189.90,si
+20,A-429Z,,Bote Toque Mágico B Para Toda la Vida,,Cap. 2 L,,,279.90,159.90,si
+20,A-425CP,,Bote Toque Mágico C Para Toda la Vida,,Cap. 3 L,,,299.90,169.90,si
+21,A-150M,,Mega Despensa,Verde,Cap. 3.1 L c/u,,,309.90,199.90,si
+21,A-150K,,Mega Despensa,Morado,Cap. 3.1 L c/u,,,309.90,199.90,si
+22,D-288E,,Practi Refri Petit,,Cap. 160 ml,,,94.90,79.90,si
+22,D-287G,,Practi Refri Chico,,Cap. 500 ml,,,149.90,89.90,si
+22,D-286G,,Practi Refri Mediano,,Cap. 1.2 L,,,184.90,124.90,si
+22,D-305G,,Practi Refri Grande,,Cap. 2.5 L,,,239.90,159.90,si
+22,D-306E,,Practi Refri Extra Grande,,Cap. 5 L,,,299.90,189.90,si
+23,D-22AR,,Súper Picadilly,,Cap. 2 L,,,379.90,,si
+23,D-262F,,Organirefri Clip (3),,Cap. 650 ml c/nivel,,,339.90,199.90,si
+24,C-219,,Dúo Frigo Versátil Plus 170 ml,,Cap. 170 ml c/u,,,,129.90,si
+24,C-105Y,,Frigofechador Chico #3,,Cap. 1 L,,,259.90,179.90,si
+24,C-218,,Frigo Versátil Plus 170 ml,,Cap. 170 ml,,,134.90,109.90,si
+25,D-499G,,Refri Modular Mediano,,Cap. 1 L,,,177.90,139.90,si
+25,D-498J,,Refri Modular Chico,,Cap. 650 ml,,,149.90,,si
+25,D-371BJ,,Mini Tazón,,Cap. 250 ml,,,149.90,99.90,si
+25,A-625,,Modular Fresh Big Cuadrado 2.6 L,,Cap. 2.6 L,,,349.90,139.90,si
+26,RG-602,,Bolsa Floralis Tupperware,,,Mide: Alto 25.5 cm X Ancho 10 cm X Largo Inferior 25.5 cm X Largo Superior 34 cm aprox.,,,159.00,si
+26,H-192C,,"1, 2, 3 Lunch",Azul,"Cap. Total: 740 ml con 2 divisiones c/u, Cap. División Grande: 530 ml, Cap. División Chica: 210 ml c/u",,,339.90,169.90,si
+26,H-192D,,"1, 2, 3 Lunch",Rosa,"Cap. Total: 740 ml con 2 divisiones c/u, Cap. División Grande: 530 ml, Cap. División Chica: 210 ml c/u",,,339.90,169.90,si
+27,SW2091T,,Termo Lunch Tupperware®,,Cap. 475 ml,,,639.90,439.90,si
+27,H-122AR,,Eco Lunch,Rosa,Cap. 550 ml c/u,,,179.90,89.90,si
+27,H-122E,,Eco Lunch,Azul,Cap. 550 ml c/u,,,179.90,89.90,si
+28,K-555A,,Trío Micro Flash Redondo Chico,,Cap. 850 ml c/u,,,,399.90,si
+28,K-237S,,Micro Flash Redondo Chico,,Cap. 850 ml,,,244.90,169.90,si
+29,K-95Q,,Domo Cristal Flash,,,Mide: 24.7 X 8.1 cm aprox.,,199.90,139.90,si
+29,K-32K,,Crystalware Mediano #2,,Cap. 1.5 L,,,379.90,259.90,si
+30,K-324,,Crystalware Redondo Chico 400 ml,,Cap. 400 ml,,,279.90,189.90,si
+30,K-325,,Crystalware Redondo Chico 600 ml,,Cap. 600 ml,,,299.90,199.90,si
+30,K-326,,Crystalware Redondo Chico 800 ml,,Cap. 800 ml,,,339.90,229.90,si
+31,K-11AQ,,Multiservicio Cristal Flash,,Cap. 3 L,,,349.90,309.90,si
+31,K-51AN,,Plato Cristal Flash con Divisiones,,Cap. 825 ml con 3 Divisiones,,,299.90,229.90,si
+31,K-238N,,Micro Flash Redondo Mediano,,Cap. 1.3 L,,,259.90,149.90,si
+31,K-44BH,,Crystalware Redondo Mediano,,Cap. 2 L,,,389.90,289.90,si
+32,SW9260,,Dual Practi Rallador Tupperware®,,Capacidad de Uso: 400 ml,,"Contenedor y Sello, Base Ralladora con Cono Dual y Manivela.",849.90,499.90,si
+33,W-912A,,Embudo Grande,,,,,89.90,44.90,si
+33,B-11B,,Cuela Fácil,,Cap. 1 L,,,179.90,89.90,si
+33,B-03Z,,Pelador,Corazón,,,,199.90,89.90,si
+33,B-225B,,Pelador,Estrella,,,,199.90,89.90,si
+34,E-248,,Dúo Tools Cucharón y Cuchara Espumadora,,,,,284.90,129.90,si
+34,E-246,,Dúo Tools Espátula y Palita Servidora,,,,,284.90,129.90,si
+35,E-99P,,Tazón para Batir Grande,,Cap. 3.2 L,,,369.90,179.90,si
+35,E-97AJ,,Tazón para Batir Chico,,Cap. 1.1 L,,,259.90,119.90,si
+36,SW125AV,,Centriescurridor Pro Tupperware®,,Cap. 4.5 L,,,499.90,,si
+36,SW1527D,,Abrelatas Tupperware®,,,Mide: 17.5 cm aprox.,,574.90,379.90,si
+36,E-161Q,,Ultra Tazón Extra Mini,,Cap. 600 ml,,,174.90,99.90,si
+37,E-210D,,Mini Tazón Basic,Rosa,Cap. 650 ml c/u,,,159.90,99.90,si
+37,E-210F,,Mini Tazón Basic,Menta,Cap. 650 ml c/u,,,159.90,99.90,si
+37,E-210B,,Mini Tazón Basic,Rosa / Blanco,Cap. 650 ml c/u,,,159.90,99.90,si
+38,SW9190,,Wow Pop Tupperware®,,,Mide: 26.5 cm X 15 cm X 22.8 cm aprox.,,699.90,449.90,si
+38,E-193E,,Súper Meditazas,,"Cap. 1/4, 1/3, 1/2, 2/3, 3/4 y 1 Taza",,,289.90,169.90,si
+38,E-192E,,Súper Medicucharas,,"Cap. 1/8, 1/4, 1/2, 1 Cucharadita, 1/2 y 1 Cucharada",,,219.90,87.90,si
+39,SW1395C,,Afilador de Cuchillos Pro Tupperware®,,,Mide: 12 cm X 5 cm X 7 cm aprox.,,429.90,339.90,si
+39,SW1800AHXX,,Cuchillo Pelador Living Tupperware®,Color sorpresa,,Mide: 8.5 cm c/u aprox.,,199.90,129.90,dudoso
+40,SW9044B,,Rallador Pro con Medidas Tupperware®,,Cap. de uso 600 ml,,,434.90,,si
+40,SW2025A,,Tijeras Multicorte Tupperware®,,,Miden: 22 cm aprox.,,554.90,384.90,si
+40,SW1481B,,Descorazonador Tupperware®,,,Mide: 24 cm aprox.,,229.90,199.90,si
+41,SW1919,,Pinzas para Asar Tupperware®,,,Miden: 39 cm X 13.1 cm X 6.8 cm aprox.,,509.90,,si
+41,SW2044,,Exprimidor de Ajos Tupperware®,,,Mide: 25 cm aprox.,,364.90,179.90,si
+41,SW9043E,,Mini Chef Supersonic Tupperware®,,Cap. 300 ml,,,584.90,379.90,si
+42,T-948H,,Refriredondo Mediano,Ojitos,Cap. 350 ml c/u,,,169.90,89.90,si
+42,T-948G,,Refriredondo Mediano,Cejitas,Cap. 350 ml c/u,,,169.90,89.90,si
+42,T-948F,,Refriredondo Mediano,Sonrisa,Cap. 350 ml c/u,,,169.90,89.90,si
+42,G-368BU,,Eco Active 750 ml Caritas,,Cap. 750 ml,,,239.90,139.90,si
+43,I-204W,,Kimono 30 L,,Cap 30 L,,,799.90,699.90,si
+44,F-1035,,Jarritas Murano,,Cap. 350 ml c/u,,*Incluye Base.,279.90,169.90,si
+45,F-385R,,Mega Tazón Murano,,Cap. 7.5 L,,,419.90,299.90,si
+45,F-225C,,Tazones de Mesa (2),,Cap. 500 ml c/u,,,369.80,189.90,si
+46,F-745C,,Tazón Century 2.4 L,,Cap. 2.4 L,,,469.90,319.90,si
+46,F-743E,,Tazón Century 4 L,,Cap. 4 L,,,529.90,399.90,si
+46,F-744C,,Tazón Century 1.3 L,,Cap. 1.3 L,,,379.90,239.90,si
+47,F-241AS,,Ensaladera Floresta,,Cap. 5.6 L,,,529.90,359.90,si
+47,F-400F,,Tazón Prisma 500 ml,,Cap. 500 ml,,,299.90,209.90,si
+47,F-397F,,Tazón Prisma 2 L,,Cap. 2 L,,,509.90,399.90,si
+47,F-398F,,Tazón Prisma 3.5 L,,Cap. 3.5 L,,,599.90,419.90,si
+48,F-155BG,,Tazón Servalier Chico,,Cap. 950 ml,,,264.90,179.90,si
+48,F-19BJ,,Tazón Servalier Mediano,,Cap. 1.3 L,,,279.90,199.90,si
+48,F-13BJ,,Tazón Servalier Grande,Melón,Cap. 1.9 L c/u,,,289.90,239.90,si
+48,F-13BK,,Tazón Servalier Grande,Azul,Cap. 1.9 L c/u,,,289.90,239.90,si
+48,F-13BL,,Tazón Servalier Grande,Verde,Cap. 1.9 L c/u,,,289.90,239.90,si
+49,F-1001E,,Tazón Murano Grande Dolce Vita,,Cap. 4.3 L,,,324.90,224.90,si
+49,G-129CC,,Cubetón Easy Go,,Cap. 8.5 L,,,549.90,349.90,si
+50,G-61AA,,Tupper Litro y Medio,,Cap. 1.5 L,,,289.90,244.90,si
+50,F-84M,,Picadilly Excelencia,,Cap. 500 ml,,,294.90,199.90,si
+50,G-45AD,,Tupperlindro,,Cap. 875 ml,,,249.90,219.90,si
+50,F-333Y,,Ponchera Premier con Domo y Sello,,Cap. 6 L,,,999.90,899.90,si
+51,T-431AW,,Cuarteto,,Cap. 150 ml,,,129.90,59.90,si
+51,T-457AI,,Confetina,Azul,Cap. 200 ml c/u,,,134.90,89.90,si
+51,T-457AG,,Confetina,Rosa,Cap. 200 ml c/u,,,134.90,89.90,si
+51,T-587F,,Eco Kids Monkey,,Cap. 350 ml,,,134.90,69.90,si
+51,T-807F,,Eco Kids Dino,,Cap. 350 ml,,,134.90,69.90,si
+52,U-1027A,,Eco Vaso,Mickey Mouse,Cap. 490 ml c/u,,,299.90,199.90,si
+52,U-931A,,Eco Vaso,Minnie Mouse,Cap. 490 ml c/u,,,299.90,199.90,si
+52,U-726B,,Plato para Cereal,Minnie Mouse,Cap. 500 ml c/u,,,184.90,99.90,si
+52,U-724B,,Plato para Cereal,Mickey Mouse,Cap. 500 ml c/u,,,184.90,99.90,si
+53,U-1219,,Bote Toque Mágico A Toy Story,,Cap. 1.25 L,,,269.90,169.90,si
+53,U-1218,,Eco Active 750 ml Toy Story,,Cap. 750 ml,,,244.90,159.90,si
+54,ESC-18,,Cuadrilunch Click Harry Potter,,,Mide: 14.7 X 13.6 X 5.3 cm aprox.,,219.90,139.90,si
+54,ESC-09,,Taza Ilúmina,Harry Potter,Cap. 350 ml c/u,,,159.90,99.90,si
+54,ESC-10,,Taza Ilúmina,Hermione,Cap. 350 ml c/u,,,159.90,99.90,si
+54,ESC-11,,Taza Ilúmina,Ron Weasley,Cap. 350 ml c/u,,,159.90,99.90,si
+55,ESC-108,,Practibote DC Babies,,Cap. 600 ml,,,209.90,,si
+55,ESC-39,,Slim Lunch DC,Joker,Cap. 590 ml c/u; Contenedor Extraíble Cap. 120 ml c/u,,,364.90,284.90,si
+55,ESC-42,,Slim Lunch DC,Harley Quinn,Cap. 590 ml c/u; Contenedor Extraíble Cap. 120 ml c/u,,,364.90,284.90,si
+56,U-1211,,Cuadrilunch Click Mickey Mouse,,,Mide: 14.7 X 13.6 X 5.3 cm aprox.,,219.90,139.90,si
+56,U-1091,,Cuadrilunch Click Stitch y Ángel,,,Mide: 14.7 X 13.6 X 5.3 cm aprox.,,219.90,139.90,si
+56,ESC-51,,Eco Active 750 ml Tweety Love,,Cap. 750 ml,,,244.90,159.90,si
+56,U-1088,,Plato para Cereal Pooh,,Cap. 500 ml,,,184.90,,si
+57,RB2611,,Regalo Base (Regalos Especiales para Anfitriones),,,,Incluye: A Ultra Tazón Grande Hojas de Otoño Cap. 7.8 L; B Jarrón Universal 3 L Cap. 3 L; C Ultra Tazón Chico Hojas de Otoño Cap. 2.75 L; D Súper Colador Cap. 2 L,1649.60,,si
+57,REA12611,,Primer Nivel (Regalos Especiales para Anfitriones),,,,Incluye: E Jarrón Universal 4.5 L Cap. 4.5 L; F Mega Tazón Hojas de Otoño Cap. 10 L; G Ultra Tazón Mediano Hojas de Otoño Cap. 4.5 L; H Medidor con Tapa 1 L Cap. 1 L; + Regalo Base,1789.60,,si
+57,RBE2611X,,Regalo Base Adicional (Regalos Especiales para Anfitriones),,,,Incluye: Ultra Tazón Mini Hojas de Otoño Cap. 1.4 L; Jumbo Tazón Hojas de Otoño Cap. 14 L,919.80,,si
+58,U-1234,,Practivaso Mickey Mouse Racing,,Cap. 470 ml,,,209.90,99.90,si
+58,U-1235,,Mini Multicositas Mickey Mouse Racing,,,Mide: 5.2 X 10.3 X 12.9 cm aprox.,,169.90,119.90,si
+59,G-900J,,Eco Active Mini,Negro,Cap. 350 ml c/u,,,139.90,64.90,si
+59,G-900E,,Eco Active Mini,Rosa,Cap. 350 ml c/u,,,139.90,64.90,si
